@@ -11,4 +11,7 @@ public class circle {
     public double square(double radius) {
         return 3.14 * radius * radius ;
     }
+    public double perimeter(double radius) {
+        return 3.14 * radius * 2;
+    }
 }
